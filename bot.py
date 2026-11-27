@@ -3,9 +3,9 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 import json
 import os
 
-TOKEN = "8629584902:AAEuAPMIW6V0eTaRRxxwvmWT7EMbGl3r3zU"
-ADMIN_ID = 7156406347
-ADMIN_USERNAME = "Taskman96"
+TOKEN = "9175376125:AAGVh3C1pvevh1JRh3cCfklXntf5lmDi3ls"
+ADMIN_ID = 8146873162
+ADMIN_USERNAME = "sumosam9617"
 
 FREE_CHANNEL_LINK = "https://t.me/+RHgUD3P9XLczZmZl"
 PREMIUM_CHANNEL_LINK = "https://t.me/+UDp2VaMp4CxiNDA1"
