@@ -7,7 +7,7 @@ TOKEN = "9175376125:AAGVh3C1pvevh1JRh3cCfklXntf5lmDi3ls"
 ADMIN_ID = 8146873162
 ADMIN_USERNAME = "sumosam9617"
 
-FREE_CHANNEL_LINK = "https://t.me/+RHgUD3P9XLczZmZl"
+FREE_CHANNEL_LINK = "https://t.me/+z7mqaH6X7ho5ZDY1"
 PREMIUM_CHANNEL_LINK = "https://t.me/+UDp2VaMp4CxiNDA1"
 
 QR_FILE = "qr.png"
