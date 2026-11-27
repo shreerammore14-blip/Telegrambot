@@ -8,7 +8,7 @@ ADMIN_ID = 8146873162
 ADMIN_USERNAME = "sumosam9617"
 
 FREE_CHANNEL_LINK = "https://t.me/+z7mqaH6X7ho5ZDY1"
-PREMIUM_CHANNEL_LINK = "https://t.me/+UDp2VaMp4CxiNDA1"
+PREMIUM_CHANNEL_LINK = "https://t.me/+UTcWy-FbpwQxYzQ1"
 
 QR_FILE = "qr.png"
 USERS_FILE = "users.json"
